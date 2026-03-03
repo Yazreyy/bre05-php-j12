@@ -1,0 +1,188 @@
+:root {
+  --neonPurple: #5e60ce;
+  --neonBlue: #64dfdf;
+  --palatinate-purple: #7400b8;
+  --white: #ffffff;
+  --skobeloff: #006466;
+
+  --gradient-top-left: linear-gradient(225deg, #7400b8, #6930c3, #5e60ce, #5390d9, #4ea8de, #48bfe3, #56cfe1);
+}
+
+
+
+
+html,
+body {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 16px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--gradient-top-left);
+  color: var(--white);
+}
+
+.layout ul {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  padding: 1rem 3rem;
+}
+
+.layout ul li {
+  border-bottom: none;
+  opacity: 1;
+}
+
+.layout ul li::before {
+  content: '';
+}
+
+.layout a {
+  text-decoration: none;
+  color: var(--white);
+}
+
+
+/*Home.phtml*/
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 2rem;
+  gap: 0.5rem;
+  min-height: calc(100vh - 60px);
+}
+
+.left-container h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.left-container h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+  opacity: 0.8;
+  max-width: 380px;
+}
+
+.right-container {
+  width: 320px;
+}
+
+.card {
+  background: rgba(94, 96, 206, 0.3);
+  border: 1px solid rgba(100, 223, 223, 0.3);
+  border-radius: 12px;
+  backdrop-filter: blur(16px);
+  padding: 1.25rem;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(100, 223, 223, 0.3);
+  margin-bottom: 0;
+}
+
+.card-top-text h3 {
+  font-size: 0.75rem;
+  color: #a855f7;
+  margin-bottom: 0.3rem;
+}
+
+.card-top-text h4 {
+  font-size: 1rem;
+  color: var(--neonBlue);
+}
+
+.card-top-img img {
+  width: 60px;
+  height: 60px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.card-bottom h5 {
+  font-size: 0.85rem;
+  color: var(--neonBlue);
+  padding: 0.65rem 0;
+  border-bottom: 1px solid rgba(100, 223, 223, 0.3);
+}
+
+.yeplist {
+  list-style: none;
+  padding: 0;
+}
+
+.yeplist li {
+  font-size: 0.8rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(100, 223, 223, 0.3);
+  opacity: 0.75;
+  cursor: pointer;
+  transition: opacity 0.2s, color 0.2s;
+
+}
+
+.yeplist li:last-child {
+  border-bottom: none;
+}
+
+.yeplist li:hover {
+  opacity: 1;
+  color: var(--neonBlue);
+}
+
+.yeplist li::before {
+  content: '▶  ';
+  font-size: 0.6rem;
+  opacity: 0.6;
+}
+
+/* nos-tarifs.phtml*/
+.conteneur {
+  text-align: center;
+  padding: 3rem;
+}
+
+.container-tarifs {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0;
+}
+
+.conteneur h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.card-tarifs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #ffffff;
+  color: black;
+  width: 300px;
+  min-height: 400px;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.titre {
+  background-color: #6930c3;
+  color: white;
+}
+
+.titre-bleu {
+  background-color: #5390d9;
+  color: white;
+}

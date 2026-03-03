@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Mini Projet Yepify</title>
+    <link rel="stylesheet" href="./assets/styles/style.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="layout">
+            <ul>
+                <li>
+                    <a href="index.php">Accueil</a>
+                </li>
+                <li>
+                    <a href="index.php?route=nos-tarifs">Nos tarifs</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <?php
+    if ($route === 'home') {
+        require 'home.phtml';
+    } elseif ($route === 'nos-tarifs') {
+        require 'nos-tarifs.phtml';
+    } else {
+        require 'notFound.phtml';
+    }
+    ?>
+</body>
+
+</html>
